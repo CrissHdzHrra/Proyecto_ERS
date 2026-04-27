@@ -1,0 +1,72 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  /* Fondo con degradado: 25% negro sólido abajo, luego transiciona a azul arriba */
+  background: linear-gradient(to top, 
+    #000000 5%, 
+    #000000 10%, 
+    #344c7f 100%
+  );
+  
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(6px + 2vmin);
+  color: white;
+}
+.App-header a {
+  display: inline-block;
+  margin: 10px;
+  padding: 8px 12px;
+  background-color: rgba(0, 216, 255, 0.1); /* Un toque de azul transparente */
+  color: #fb6161; /* Azul React */
+  text-decoration: none;
+  border: 2px solid #d13e40;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: all 0.3s ease; /* Para que el cambio sea suave */
+}
+.App-link {
+  color: #61dafb;
+}
+/* Efecto cuando pasas el mouse por encima */
+.App-header a:hover {
+  background-color: #f33f3f;
+  color: #282c34;
+  transform: translateY(-3px); /* Pequeño salto hacia arriba */
+  box-shadow: 0px 5px 15px rgba(97, 218, 251, 0.4);
+}
+
+/* El link de LinkedIn puede tener un color distinto si quieres resaltarlo */
+.App-link {
+  border-color: #00a0dc !important;
+  color: #00a0dc !important;
+}
+
+.App-link:hover {
+  background-color: #00a0dc !important;
+  color: white !important;
+}
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
